@@ -18,7 +18,6 @@ export default function RootLayout({
         <header style={{ padding: 12, borderBottom: "1px solid #eee" }}>
           <nav style={{ display: "flex", gap: 12 }}>
             <a href="/">SSR Gallery</a>
-            <a href="/client">Client (React Query)</a>
           </nav>
         </header>
         <Providers>{children}</Providers>
